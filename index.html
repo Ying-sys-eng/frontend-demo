@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Interface</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f4f8;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .card {
+      background: white;
+      width: 300px;
+      margin: auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    input {
+      width: 90%;
+      padding: 8px;
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      width: 100%;
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Simple Interface</h2>
+    <input id="nameInput" placeholder="Enter your name" />
+    <button onclick="showName()">Submit</button>
+    <p id="result"></p>
+  </div>
+
+  <script>
+    function showName() {
+      const name = document.getElementById("nameInput").value;
+      document.getElementById("result").innerText = "Hello, " + name;
+    }
+  </script>
+</body>
+</html>
